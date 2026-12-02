@@ -534,9 +534,10 @@ if(localStorage.getItem('atylem_ga_consent') === 'accepted') loadGA();
   "url": "https://www.atylem.fr/marches-publics.html",
   "serviceType": "Réponse aux marchés publics pour artisans",
   "provider": {
-    "@type": "LocalBusiness",
+    "@type": "ProfessionalService",
+    "@id": "https://www.atylem.fr/#atylem",
     "name": "ATYLEM",
-    "url": "https://www.atylem.fr"
+    "url": "https://www.atylem.fr/"
   },
   "areaServed": [
     "Savoie",
@@ -546,6 +547,47 @@ if(localStorage.getItem('atylem_ga_consent') === 'accepted') loadGA();
     "@type": "BusinessAudience",
     "name": "Artisans et TPE"
   }
+}
+</script>
+<style>
+.faq{max-width:860px;display:grid;gap:12px;margin-top:8px}
+.faq details{background:#fff;border:1px solid var(--border);border-radius:14px;padding:16px 20px}
+.faq summary{cursor:pointer;font-weight:700;font-size:16px;color:#1e1e1e;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:#a54bd2;font-size:20px;line-height:1}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{margin-top:10px;font-size:15px;color:#444;line-height:1.75}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Une TPE ou un artisan peut-il répondre aux marchés publics ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, et c'est souvent une part de chiffre d'affaires stable, à condition de répondre régulièrement avec un dossier complet et déposé dans les délais."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelles pièces faut-il pour candidater ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En général les formulaires DC1 et DC2 ou leurs équivalents, les attestations fiscales et sociales, un Kbis et les attestations d'assurance, plus le mémoire technique. La liste exacte figure dans le règlement de consultation de chaque marché."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Rédigez-vous le mémoire technique ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui : je rédige et mets en forme le mémoire qui présente vos moyens, vos méthodes et vos références, puis je m'occupe du dépôt sur la plateforme et du suivi."
+      }
+    }
+  ]
 }
 </script>
 </head>
@@ -652,6 +694,16 @@ if(localStorage.getItem('atylem_ga_consent') === 'accepted') loadGA();
   <h2 class="s-title" style="margin-bottom:24px;">Une assistante <span class="grad-text">qui connaît le bâtiment</span></h2>
   <div class="about-text" style="max-width:820px;">
     <p>Pour les artisans savoyards qui répondent aux consultations des communes et du département, la réponse aux marchés publics s'inscrit dans un suivi global : je connais déjà votre activité, vos références et vos moyens quand il faut monter un dossier dans un délai serré.</p>
+  </div>
+</section>
+
+<section>
+  <div class="s-label"><div class="dots"><span class="dot dot-b"></span><span class="dot dot-p"></span><span class="dot dot-k"></span></div>Questions fréquentes</div>
+  <h2 class="s-title" style="margin-bottom:24px;">Vos questions, <span class="grad-text">mes réponses</span></h2>
+  <div class="faq">
+    <details><summary>Une TPE ou un artisan peut-il répondre aux marchés publics ?</summary><p>Oui, et c'est souvent une part de chiffre d'affaires stable, à condition de répondre régulièrement avec un dossier complet et déposé dans les délais.</p></details>
+    <details><summary>Quelles pièces faut-il pour candidater ?</summary><p>En général les formulaires DC1 et DC2 ou leurs équivalents, les attestations fiscales et sociales, un Kbis et les attestations d'assurance, plus le mémoire technique. La liste exacte figure dans le règlement de consultation de chaque marché.</p></details>
+    <details><summary>Rédigez-vous le mémoire technique ?</summary><p>Oui : je rédige et mets en forme le mémoire qui présente vos moyens, vos méthodes et vos références, puis je m'occupe du dépôt sur la plateforme et du suivi.</p></details>
   </div>
 </section>
 

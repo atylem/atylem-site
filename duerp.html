@@ -534,9 +534,10 @@ if(localStorage.getItem('atylem_ga_consent') === 'accepted') loadGA();
   "url": "https://www.atylem.fr/duerp.html",
   "serviceType": "DUERP obligatoire : Document Unique des Risques Professionnels",
   "provider": {
-    "@type": "LocalBusiness",
+    "@type": "ProfessionalService",
+    "@id": "https://www.atylem.fr/#atylem",
     "name": "ATYLEM",
-    "url": "https://www.atylem.fr"
+    "url": "https://www.atylem.fr/"
   },
   "areaServed": [
     "Savoie",
@@ -546,6 +547,55 @@ if(localStorage.getItem('atylem_ga_consent') === 'accepted') loadGA();
     "@type": "BusinessAudience",
     "name": "Artisans et TPE"
   }
+}
+</script>
+<style>
+.faq{max-width:860px;display:grid;gap:12px;margin-top:8px}
+.faq details{background:#fff;border:1px solid var(--border);border-radius:14px;padding:16px 20px}
+.faq summary{cursor:pointer;font-weight:700;font-size:16px;color:#1e1e1e;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:#a54bd2;font-size:20px;line-height:1}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{margin-top:10px;font-size:15px;color:#444;line-height:1.75}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Le DUERP est-il obligatoire pour une petite entreprise ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, dès le premier salarié, apprenti compris, quel que soit le secteur. Il doit être mis à jour au moins une fois par an dès 11 salariés, et pour toutes les entreprises à chaque changement important des conditions de travail."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que risque-t-on sans DUERP ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depuis le 27 juin 2026, l'absence de DUERP peut être sanctionnée par une amende administrative allant jusqu'à 4 000 € par salarié concerné. Un DUERP qui n'est pas à jour reste passible d'une amende pénale de 1 500 € pour un entrepreneur individuel et 7 500 € pour une société."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de temps faut-il conserver le DUERP ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Toutes ses versions sont conservées 40 ans. Il est transmis au service de prévention et de santé au travail à chaque mise à jour et tenu à la disposition des salariés, du médecin du travail et de l'inspection du travail."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pouvez-vous faire le DUERP de mon métier ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui : bâtiment, fabrication, services ou alimentation. Je viens voir l'atelier, le dépôt ou un chantier type, j'échange avec vous et vos salariés, puis je rédige le document et le plan d'actions, et je suis les mises à jour."
+      }
+    }
+  ]
 }
 </script>
 </head>
@@ -726,6 +776,17 @@ if(localStorage.getItem('atylem_ga_consent') === 'accepted') loadGA();
   </div>
 </section>
 
+
+<section>
+  <div class="s-label"><div class="dots"><span class="dot dot-b"></span><span class="dot dot-p"></span><span class="dot dot-k"></span></div>Questions fréquentes</div>
+  <h2 class="s-title" style="margin-bottom:24px;">Vos questions, <span class="grad-text">mes réponses</span></h2>
+  <div class="faq">
+    <details><summary>Le DUERP est-il obligatoire pour une petite entreprise ?</summary><p>Oui, dès le premier salarié, apprenti compris, quel que soit le secteur. Il doit être mis à jour au moins une fois par an dès 11 salariés, et pour toutes les entreprises à chaque changement important des conditions de travail.</p></details>
+    <details><summary>Que risque-t-on sans DUERP ?</summary><p>Depuis le 27 juin 2026, l'absence de DUERP peut être sanctionnée par une amende administrative allant jusqu'à 4 000 € par salarié concerné. Un DUERP qui n'est pas à jour reste passible d'une amende pénale de 1 500 € pour un entrepreneur individuel et 7 500 € pour une société.</p></details>
+    <details><summary>Combien de temps faut-il conserver le DUERP ?</summary><p>Toutes ses versions sont conservées 40 ans. Il est transmis au service de prévention et de santé au travail à chaque mise à jour et tenu à la disposition des salariés, du médecin du travail et de l'inspection du travail.</p></details>
+    <details><summary>Pouvez-vous faire le DUERP de mon métier ?</summary><p>Oui : bâtiment, fabrication, services ou alimentation. Je viens voir l'atelier, le dépôt ou un chantier type, j'échange avec vous et vos salariés, puis je rédige le document et le plan d'actions, et je suis les mises à jour.</p></details>
+  </div>
+</section>
 
 <section class="s-alt" style="padding:60px 8%;">
   <h2 class="s-title" style="margin-bottom:24px;font-size:26px;">À voir aussi</h2>
