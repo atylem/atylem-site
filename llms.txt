@@ -1,0 +1,41 @@
+# ATYLEM
+
+> ATYLEM est le cabinet d'Alison STRAKA, secrétaire indépendante et assistante de direction & gestion installée en Cœur de Savoie depuis 2018. Elle prend en charge le secrétariat, la gestion administrative, commerciale et RH, et la conformité (DUERP, affichage obligatoire, facture électronique, marchés publics) des artisans et TPE de Savoie et du Haut-Grésivaudan (Isère).
+
+Informations clés :
+
+- Statut : ATYLEM SARL, RCS CHAMBÉRY 880 563 697, créée en 2018.
+- Adresse : 55 rue de la Chapelle, 73110 LA CHAPELLE-BLANCHE (Savoie).
+- Contact : contact@atylem.fr, 07 83 73 68 27.
+- Clients : artisans du bâtiment et des travaux publics, garages, ateliers de fabrication et de métallurgie, commerces et TPE.
+- Mode d'intervention : créneau fixe dans les locaux du client et suivi à distance. Hors secteur, tout peut se faire à distance.
+- Facturation : forfait mensuel selon le nombre d'heures par semaine, ou devis pour une mission ponctuelle.
+- Ce qu'ATYLEM ne fait pas : la saisie comptable, les déclarations fiscales et le bilan, réservés à l'expert-comptable. ATYLEM prépare les pièces et les transmet au cabinet du client.
+
+## Zones d'intervention
+
+- [Bassin chambérien](https://www.atylem.fr/secretaire-independante-chambery.html) : CHAMBÉRY, BARBERAZ, LA RAVOIRE, CHALLES-LES-EAUX, SAINT-ALBAN-LEYSSE, BASSENS.
+- [Cœur de Savoie](https://www.atylem.fr/secretaire-independante-montmelian.html) : MONTMÉLIAN, LA ROCHETTE, CHIGNIN, SAINT-PIERRE-D'ALBIGNY, LES MARCHES.
+- [Haut-Grésivaudan](https://www.atylem.fr/secretaire-independante-pontcharra.html) : PONTCHARRA, ALLEVARD, LE TOUVET, CROLLES, CHAPAREILLAN (Isère).
+- [Bassin albertvillois](https://www.atylem.fr/secretaire-independante-albertville.html) : ALBERTVILLE, GRÉSY-SUR-ISÈRE, FRONTENEX, SAINTE-HÉLÈNE-SUR-ISÈRE.
+- [Maurienne](https://www.atylem.fr/secretaire-independante-maurienne.html) : AIGUEBELLE, ÉPIERRE, ARGENTINE, LA CHAMBRE, SAINT-JEAN-DE-MAURIENNE.
+
+## Services
+
+- [Gestion administrative](https://www.atylem.fr/gestion-administrative.html) : courriers, agenda, boîte mail, accueil téléphonique, classement.
+- [Gestion financière et commerciale](https://www.atylem.fr/gestion-financiere-commerciale.html) : devis, factures, suivi des règlements, relances des impayés.
+- [Préparation comptable](https://www.atylem.fr/prepa-comptable.html) : tri et classement des pièces, rapprochement bancaire, transmission à l'expert-comptable.
+- [Préparation et suivi RH](https://www.atylem.fr/prepa-suivi-rh.html) : dossiers d'embauche, congés, absences, visites médicales, éléments de paie transmis au gestionnaire de paie.
+- [DUERP](https://www.atylem.fr/duerp.html) : élaboration et mise à jour du document unique d'évaluation des risques professionnels, avec visite sur site et plan d'actions.
+- [Affichage obligatoire et suivi du personnel](https://www.atylem.fr/affichage-obligatoire.html) : vérification et mise à jour selon l'effectif et la convention collective.
+- [Marchés publics](https://www.atylem.fr/marches-publics.html) : dossier de candidature (DC1, DC2, attestations), mémoire technique, dépôt et suivi.
+- [Facture électronique](https://www.atylem.fr/facturation-electronique.html) : choix d'une plateforme agréée et mise en place.
+- [Automatisation et IA](https://www.atylem.fr/ia-automatisation.html) : automatisation des tâches répétitives avec Make, Zapier ou des agents IA sur mesure.
+
+## Articles
+
+- [Facture électronique : ce que les artisans de Savoie doivent faire avant septembre 2027](https://www.atylem.fr/facture-electronique-artisans-savoie-2027.html)
+
+## Optional
+
+- [Accueil](https://www.atylem.fr/) : présentation d'Alison STRAKA, références clients, contact.

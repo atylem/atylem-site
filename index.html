@@ -1241,12 +1241,14 @@ if(pauseBtn && clientsTrackEl) {
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
+  "@type": "ProfessionalService",
+  "@id": "https://www.atylem.fr/#atylem",
   "name": "ATYLEM",
-  "description": "Assistante de direction & gestion indépendante en Cœur de Savoie : secrétariat externalisé pour artisans et TPE",
+  "legalName": "ATYLEM SARL",
+  "description": "Secrétaire indépendante et assistante de direction & gestion en Savoie depuis 2018 : secrétariat externalisé et conformité (DUERP, affichage obligatoire, facture électronique, marchés publics) pour les artisans et TPE. ATYLEM ne fait pas de saisie comptable, réservée à l'expert-comptable.",
   "image": "https://www.atylem.fr/assets/og-atylem.jpg",
   "logo": "https://www.atylem.fr/assets/favicon-192.png",
-  "url": "https://www.atylem.fr",
+  "url": "https://www.atylem.fr/",
   "telephone": "+33783736827",
   "email": "contact@atylem.fr",
   "address": {
@@ -1254,6 +1256,7 @@ if(pauseBtn && clientsTrackEl) {
     "streetAddress": "55 rue de la Chapelle",
     "addressLocality": "LA CHAPELLE-BLANCHE",
     "postalCode": "73110",
+    "addressRegion": "Savoie",
     "addressCountry": "FR"
   },
   "geo": {
@@ -1263,12 +1266,151 @@ if(pauseBtn && clientsTrackEl) {
   },
   "founder": {
     "@type": "Person",
-    "name": "Alison STRAKA"
+    "@id": "https://www.atylem.fr/#alison-straka",
+    "name": "Alison STRAKA",
+    "jobTitle": "Assistante de direction & gestion"
   },
   "foundingDate": "2018",
-  "areaServed": "Savoie, Isère",
+  "vatID": "FR87880563697",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "SIREN",
+    "value": "880563697"
+  },
+  "areaServed": [
+    {
+      "@type": "AdministrativeArea",
+      "name": "Savoie"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Isère"
+    },
+    {
+      "@type": "City",
+      "name": "CHAMBÉRY"
+    },
+    {
+      "@type": "City",
+      "name": "MONTMÉLIAN"
+    },
+    {
+      "@type": "City",
+      "name": "LA ROCHETTE"
+    },
+    {
+      "@type": "City",
+      "name": "SAINT-PIERRE-D'ALBIGNY"
+    },
+    {
+      "@type": "City",
+      "name": "PONTCHARRA"
+    },
+    {
+      "@type": "City",
+      "name": "ALBERTVILLE"
+    },
+    {
+      "@type": "City",
+      "name": "SAINT-JEAN-DE-MAURIENNE"
+    }
+  ],
+  "knowsAbout": [
+    "secrétariat externalisé",
+    "DUERP",
+    "affichage obligatoire",
+    "facture électronique",
+    "marchés publics",
+    "préparation comptable",
+    "suivi RH",
+    "automatisation"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Services ATYLEM",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Secrétariat externalisé et gestion administrative",
+          "url": "https://www.atylem.fr/gestion-administrative.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Gestion financière et commerciale",
+          "url": "https://www.atylem.fr/gestion-financiere-commerciale.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Préparation comptable",
+          "url": "https://www.atylem.fr/prepa-comptable.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Préparation et suivi RH",
+          "url": "https://www.atylem.fr/prepa-suivi-rh.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Document unique d'évaluation des risques (DUERP)",
+          "url": "https://www.atylem.fr/duerp.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Affichage obligatoire et suivi du personnel",
+          "url": "https://www.atylem.fr/affichage-obligatoire.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Réponse aux marchés publics",
+          "url": "https://www.atylem.fr/marches-publics.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Facture électronique",
+          "url": "https://www.atylem.fr/facturation-electronique.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Automatisation et IA",
+          "url": "https://www.atylem.fr/ia-automatisation.html"
+        }
+      }
+    ]
+  },
   "priceRange": "€€",
-  "sameAs": ["https://www.atylem.fr", "https://www.facebook.com/atylem/", "https://www.instagram.com/atylem73/"]
+  "sameAs": [
+    "https://www.facebook.com/atylem/",
+    "https://www.instagram.com/atylem73/",
+    "https://www.pagesjaunes.fr/pros/65690892",
+    "https://www.malt.fr/profile/alisonstraka",
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/atylem-atylem-880563697"
+  ]
 }
 </script>
 <script>

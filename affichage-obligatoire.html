@@ -534,9 +534,10 @@ if(localStorage.getItem('atylem_ga_consent') === 'accepted') loadGA();
   "url": "https://www.atylem.fr/affichage-obligatoire.html",
   "serviceType": "Affichage obligatoire et suivi du personnel",
   "provider": {
-    "@type": "LocalBusiness",
+    "@type": "ProfessionalService",
+    "@id": "https://www.atylem.fr/#atylem",
     "name": "ATYLEM",
-    "url": "https://www.atylem.fr"
+    "url": "https://www.atylem.fr/"
   },
   "areaServed": [
     "Savoie",
@@ -546,6 +547,47 @@ if(localStorage.getItem('atylem_ga_consent') === 'accepted') loadGA();
     "@type": "BusinessAudience",
     "name": "Artisans et TPE"
   }
+}
+</script>
+<style>
+.faq{max-width:860px;display:grid;gap:12px;margin-top:8px}
+.faq details{background:#fff;border:1px solid var(--border);border-radius:14px;padding:16px 20px}
+.faq summary{cursor:pointer;font-weight:700;font-size:16px;color:#1e1e1e;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:#a54bd2;font-size:20px;line-height:1}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{margin-top:10px;font-size:15px;color:#444;line-height:1.75}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Dès quand l'affichage obligatoire s'applique-t-il ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dès le premier salarié. La liste des informations à afficher dépend ensuite de votre effectif, de votre secteur et de votre convention collective, et elle évolue avec les textes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que doit contenir le panneau d'affichage ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Notamment les coordonnées de l'inspection du travail et du service de prévention et de santé au travail, les numéros d'urgence et consignes incendie, les horaires collectifs, la convention collective applicable, les textes sur le harcèlement et la discrimination, l'égalité professionnelle, l'interdiction de fumer et de vapoter, les départs en congés et l'accès au Document Unique."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que faites-vous concrètement ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Je vérifie votre affichage et votre suivi du personnel selon votre effectif et votre convention collective, je les mets à jour et je les maintiens dans le temps, notamment à chaque embauche."
+      }
+    }
+  ]
 }
 </script>
 </head>
@@ -662,6 +704,16 @@ if(localStorage.getItem('atylem_ga_consent') === 'accepted') loadGA();
   <div class="about-text" style="max-width:820px;">
     <p>Pour les TPE de Cœur de Savoie et du bassin chambérien, l'affichage obligatoire et le suivi du personnel sont des obligations que personne n'a le temps de suivre, mais qu'on regrette de ne pas avoir suivies le jour d'un contrôle. Avec mon passé d'animatrice sécurité-environnement dans l'industrie, je connais ces exigences de l'intérieur.</p>
     <p style="font-size:13px; color:#6b6b74;">Information générale à jour en novembre 2026, qui ne constitue pas un conseil juridique. Les textes de référence sont consultables sur code.travail.gouv.fr et service-public.fr, et les obligations exactes dépendent de votre situation.</p>
+  </div>
+</section>
+
+<section>
+  <div class="s-label"><div class="dots"><span class="dot dot-b"></span><span class="dot dot-p"></span><span class="dot dot-k"></span></div>Questions fréquentes</div>
+  <h2 class="s-title" style="margin-bottom:24px;">Vos questions, <span class="grad-text">mes réponses</span></h2>
+  <div class="faq">
+    <details><summary>Dès quand l'affichage obligatoire s'applique-t-il ?</summary><p>Dès le premier salarié. La liste des informations à afficher dépend ensuite de votre effectif, de votre secteur et de votre convention collective, et elle évolue avec les textes.</p></details>
+    <details><summary>Que doit contenir le panneau d'affichage ?</summary><p>Notamment les coordonnées de l'inspection du travail et du service de prévention et de santé au travail, les numéros d'urgence et consignes incendie, les horaires collectifs, la convention collective applicable, les textes sur le harcèlement et la discrimination, l'égalité professionnelle, l'interdiction de fumer et de vapoter, les départs en congés et l'accès au Document Unique.</p></details>
+    <details><summary>Que faites-vous concrètement ?</summary><p>Je vérifie votre affichage et votre suivi du personnel selon votre effectif et votre convention collective, je les mets à jour et je les maintiens dans le temps, notamment à chaque embauche.</p></details>
   </div>
 </section>
 
